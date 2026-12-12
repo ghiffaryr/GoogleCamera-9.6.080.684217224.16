@@ -1,0 +1,32 @@
+.class public final Lmzj;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# static fields
+.field public static final a:Lmsn;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    .line 2
+    new-instance v0, Lmsn;
+
+    .line 3
+    const/4 v1, 0x7
+
+    .line 4
+    .line 5
+    .line 6
+    invoke-direct {v0, v1}, Lmsn;-><init>(I)V
+
+    .line 7
+    .line 8
+    sput-object v0, Lmzj;->a:Lmsn;
+
+    .line 9
+    return-void
+.end method

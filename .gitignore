@@ -1,0 +1,13 @@
+# Build output
+build/
+*.apk
+*.zip
+
+# Large proprietary binaries (use your own base APK)
+assets/
+lib/
+
+# OS and editor files
+.DS_Store
+.idea/
+*.iml

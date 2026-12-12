@@ -1,0 +1,226 @@
+.class public final Loh;
+.super Loj;
+.source "PG"
+
+# interfaces
+.implements Ljava/util/Iterator;
+
+
+# instance fields
+.field final synthetic a:Lok;
+
+.field private b:Log;
+
+.field private c:Z
+
+
+# direct methods
+.method public constructor <init>(Lok;)V
+    .locals 0
+
+    .line 1
+    .line 2
+    iput-object p1, p0, Loh;->a:Lok;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {p0}, Loj;-><init>()V
+
+    .line 6
+    const/4 p1, 0x1
+
+    .line 7
+    .line 8
+    iput-boolean p1, p0, Loh;->c:Z
+
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a()Ljava/util/Map$Entry;
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-boolean v0, p0, Loh;->c:Z
+
+    .line 3
+    .line 4
+    if-eqz v0, :cond_0
+
+    .line 5
+    const/4 v0, 0x0
+
+    .line 6
+    .line 7
+    iput-boolean v0, p0, Loh;->c:Z
+
+    .line 8
+    .line 9
+    iget-object v0, p0, Loh;->a:Lok;
+
+    .line 10
+    .line 11
+    iget-object v0, v0, Lok;->b:Log;
+
+    .line 12
+    .line 13
+    :goto_0
+    iput-object v0, p0, Loh;->b:Log;
+
+    .line 14
+    goto :goto_1
+
+    .line 15
+    .line 16
+    :cond_0
+    iget-object v0, p0, Loh;->b:Log;
+
+    .line 17
+    .line 18
+    if-eqz v0, :cond_1
+
+    .line 19
+    .line 20
+    iget-object v0, v0, Log;->c:Log;
+
+    .line 21
+    goto :goto_0
+
+    .line 22
+    :cond_1
+    const/4 v0, 0x0
+
+    .line 23
+    goto :goto_0
+
+    .line 24
+    .line 25
+    :goto_1
+    iget-object p0, p0, Loh;->b:Log;
+
+    .line 26
+    return-object p0
+.end method
+
+.method public final bV(Log;)V
+    .locals 1
+
+    .line 1
+    .line 2
+    iget-object v0, p0, Loh;->b:Log;
+
+    .line 3
+    .line 4
+    if-ne p1, v0, :cond_1
+
+    .line 5
+    .line 6
+    iget-object p1, v0, Log;->d:Log;
+
+    .line 7
+    .line 8
+    iput-object p1, p0, Loh;->b:Log;
+
+    .line 9
+    .line 10
+    if-nez p1, :cond_0
+
+    .line 11
+    const/4 p1, 0x1
+
+    .line 12
+    goto :goto_0
+
+    .line 13
+    :cond_0
+    const/4 p1, 0x0
+
+    .line 14
+    .line 15
+    :goto_0
+    iput-boolean p1, p0, Loh;->c:Z
+
+    .line 16
+    :cond_1
+    return-void
+.end method
+
+.method public final hasNext()Z
+    .locals 3
+
+    .line 1
+    .line 2
+    iget-boolean v0, p0, Loh;->c:Z
+
+    .line 3
+    const/4 v1, 0x1
+
+    .line 4
+    const/4 v2, 0x0
+
+    .line 5
+    .line 6
+    if-eqz v0, :cond_1
+
+    .line 7
+    .line 8
+    iget-object p0, p0, Loh;->a:Lok;
+
+    .line 9
+    .line 10
+    iget-object p0, p0, Lok;->b:Log;
+
+    .line 11
+    .line 12
+    if-eqz p0, :cond_0
+
+    .line 13
+    return v1
+
+    .line 14
+    :cond_0
+    return v2
+
+    .line 15
+    .line 16
+    :cond_1
+    iget-object p0, p0, Loh;->b:Log;
+
+    .line 17
+    .line 18
+    if-eqz p0, :cond_2
+
+    .line 19
+    .line 20
+    iget-object p0, p0, Log;->c:Log;
+
+    .line 21
+    .line 22
+    if-eqz p0, :cond_2
+
+    .line 23
+    return v1
+
+    .line 24
+    :cond_2
+    return v2
+.end method
+
+.method public final bridge synthetic next()Ljava/lang/Object;
+    .locals 0
+
+    .line 1
+    .line 2
+    .line 3
+    invoke-virtual {p0}, Loh;->a()Ljava/util/Map$Entry;
+
+    .line 4
+    move-result-object p0
+
+    .line 5
+    return-object p0
+.end method

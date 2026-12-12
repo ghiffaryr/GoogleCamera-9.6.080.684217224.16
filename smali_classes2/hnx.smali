@@ -1,0 +1,76 @@
+.class public final Lhnx;
+.super Ljava/lang/Object;
+.source "PG"
+
+
+# static fields
+.field public static final a:Lhmm;
+
+.field public static final b:Lhmm;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 2
+
+    .line 1
+    .line 2
+    new-instance v0, Lstj;
+
+    .line 3
+    .line 4
+    .line 5
+    invoke-direct {v0}, Lstj;-><init>()V
+
+    .line 6
+    .line 7
+    const-string v1, "camera.chameleon.enabled"
+
+    .line 8
+    .line 9
+    iput-object v1, v0, Lstj;->b:Ljava/lang/Object;
+
+    .line 10
+    .line 11
+    .line 12
+    invoke-virtual {v0}, Lstj;->r()Lhmm;
+
+    .line 13
+    move-result-object v0
+
+    .line 14
+    .line 15
+    sput-object v0, Lhnx;->a:Lhmm;
+
+    .line 16
+    .line 17
+    new-instance v0, Lstj;
+
+    .line 18
+    .line 19
+    .line 20
+    invoke-direct {v0}, Lstj;-><init>()V
+
+    .line 21
+    .line 22
+    const-string v1, "camera.enable_show_cct"
+
+    .line 23
+    .line 24
+    iput-object v1, v0, Lstj;->b:Ljava/lang/Object;
+
+    .line 25
+    .line 26
+    .line 27
+    invoke-virtual {v0}, Lstj;->r()Lhmm;
+
+    .line 28
+    move-result-object v0
+
+    .line 29
+    .line 30
+    sput-object v0, Lhnx;->b:Lhmm;
+
+    .line 31
+    return-void
+.end method

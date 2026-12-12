@@ -1,0 +1,11 @@
+.class public interface abstract Lqiv;
+.super Ljava/lang/Object;
+.source "PG"
+
+# interfaces
+.implements Lqez;
+
+
+# virtual methods
+.method public abstract a()V
+.end method
